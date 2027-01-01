@@ -1,4 +1,4 @@
-Project Matrixx Revived
+Project Matrixx
 ============
 
 Submitting patches

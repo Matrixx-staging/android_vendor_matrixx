@@ -1,7 +1,7 @@
 PRODUCT_VERSION_MAJOR = 17
 PRODUCT_VERSION_MINOR = 0
 
-# Increase MatrixxRevived Version with each major release.
+# Increase Matrixx Version with each major release.
 MATRIXX_BASE_VERSION := 13.0
 
 MATRIXX_CODENAME := Resurgence
@@ -15,7 +15,7 @@ else
 endif
 
 # Internal version
-MATRIXX_VERSION := MatrixxRevived-v$(MATRIXX_BASE_VERSION)-$(MATRIXX_CODENAME)-$(MATRIXX_BUILD_TYPE)-$(MATRIXX_BUILD)-$(MATRIXX_BUILD_VARIANT)-$(shell date +%Y%m%d-%H%M)
+MATRIXX_VERSION := Matrixx-v$(MATRIXX_BASE_VERSION)-$(MATRIXX_CODENAME)-$(MATRIXX_BUILD_TYPE)-$(MATRIXX_BUILD)-$(MATRIXX_BUILD_VARIANT)-$(shell date +%Y%m%d-%H%M)
 
 # Display version
 MATRIXX_DISPLAY_VERSION := v$(MATRIXX_BASE_VERSION)-$(MATRIXX_CODENAME)
